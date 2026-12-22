@@ -29,6 +29,13 @@
       "link": "https://github.com/"
     },
     {
+      "title": "Analyse de risque",
+      "description": "Intégration de la sécurité dans les projets.",
+      "technologies": ["HTML", "CSS", "UI"],
+      "symbol": "SYS",
+      "link": "https://github.com/"
+    },
+    {
       "title": "Générateur Ansible",
       "description": "Un projet d'automatisation qui utilise Python et Jinja2 pour générer des playbooks Ansible à partir de données.",
       "technologies": ["Python", "Ansible", "Jinja2"],
