@@ -1,103 +1,232 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio futuriste de développeur web et automatisation.">
-  <title>Portfolio | Développeur futuriste</title>
-  <link rel="stylesheet" href="style.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Abdellatif Rafiki, expert GRC, cybersécurité et AI Security. Gouvernance, analyse de risques, conformité et sécurité de l'IA.">
+  <meta name="theme-color" content="#070b18">
+  <title>Abdellatif Rafiki | GRC, Cybersécurité & AI Security</title>
+  <link rel="stylesheet" href="styles_rafiki.css">
 </head>
 <body>
-  <div class="background-grid" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
-      <span class="brand-icon">&lt;/&gt;</span>
-      <span>Mon <b>Portfolio</b></span>
-    </a>
-    <nav>
-      <a class="nav-link active" href="#accueil">⌂ <span>Accueil</span></a>
-      <a class="nav-link" href="#apropos">◉ <span>À propos</span></a>
-      <a class="nav-link" href="#projets">▣ <span>Projets</span></a>
-      <a class="nav-link" href="#contact">✉ <span>Contact</span></a>
-    </nav>
-    <a class="availability" href="#contact"><span class="pulse"></span> Disponible pour projets</a>
+  <a class="skip-link" href="#main">Aller au contenu principal</a>
+
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Retour à l'accueil">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span>
+          <strong>Abdellatif Rafiki</strong>
+          <small>GRC · Cybersécurité · AI Security</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+        <span class="sr-only">Ouvrir le menu</span>
+      </button>
+
+      <nav id="main-nav" class="main-nav" aria-label="Navigation principale">
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Expérience</a>
+        <a href="#etudes-de-cas">Études de cas</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="availability" href="#contact">
+        <span class="status-dot" aria-hidden="true"></span>
+        Échange professionnel
+      </a>
+    </div>
   </header>
 
-  <main>
-    <section class="hero section" id="accueil">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> PORTFOLIO • 2026</p>
-        <h1>Je crée le web<br>du <span class="gradient-text">futur.</span></h1>
-        <p class="hero-description" id="intro">Développeur passionné par le web, l'automatisation et les technologies innovantes.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#projets">Explorer mes projets <span>↗</span></a>
-          <a class="button button-ghost" href="#contact">Me contacter</a>
+  <main id="main">
+    <section class="hero section-shell">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">GOUVERNANCE · RISQUE · CONFORMITÉ</p>
+          <h1>Maîtriser le risque numérique.<br><span>Sécuriser l'innovation.</span></h1>
+          <p class="hero-lead">Expert GRC & Cybersécurité spécialisé dans l'AI-Augmented Security Governance, j'accompagne les organisations critiques dans la maîtrise de leurs risques, leur conformité et la sécurisation de leurs usages de l'intelligence artificielle.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#expertise">Découvrir mon expertise <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#contact">Me contacter</a>
+          </div>
+          <div class="trust-row" aria-label="Principaux repères professionnels">
+            <div><strong>13+</strong><span>ans d'expérience</span></div>
+            <div><strong>ISO 27001</strong><span>Lead Auditor</span></div>
+            <div><strong>3</strong><span>secteurs critiques</span></div>
+          </div>
         </div>
-        <div class="hero-stats">
-          <div><strong id="project-count">00</strong><span>Projets réalisés</span></div>
-          <div><strong id="skill-count">00</strong><span>Technologies</span></div>
-          <div><strong>∞</strong><span>Curiosité</span></div>
+
+        <div class="hero-visual" aria-label="Schéma des domaines d'expertise" role="img">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit orbit-three"></div>
+          <div class="core">
+            <span class="core-symbol">◈</span>
+            <strong>AI SECURITY</strong>
+            <small>GRC · RISK · TRUST</small>
+          </div>
+          <span class="orbit-label label-one">ISO 27001</span>
+          <span class="orbit-label label-two">EU AI Act</span>
+          <span class="orbit-label label-three">EBIOS RM</span>
+          <span class="orbit-label label-four">NIS2 · DORA</span>
         </div>
-      </div>
-      <div class="hero-visual" aria-label="Illustration futuriste décorative">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="orbit orbit-three"></div>
-        <div class="core">
-          <div class="core-symbol">&lt; <span>/</span> &gt;</div>
-          <div class="core-caption">DIGITAL CREATOR</div>
-        </div>
-        <span class="floating-tag tag-top">HTML // CSS</span>
-        <span class="floating-tag tag-bottom">AUTOMATION + DevOps</span>
-        <span class="visual-dot dot-one"></span><span class="visual-dot dot-two"></span>
       </div>
     </section>
 
-    <section class="about-panel section" id="apropos">
-      <div class="about-text">
-        <p class="section-kicker">01 / À PROPOS</p>
-        <h2>Construire. <span class="gradient-text">Innover.</span><br>Automatiser.</h2>
-        <p id="about-description">J'aime transformer des idées en expériences web modernes, accessibles et efficaces. Je m'intéresse aussi à l'automatisation et à l'administration des systèmes.</p>
-        <div class="skill-tags" id="skill-tags"></div>
-      </div>
-      <div class="skills-side">
-        <p class="section-kicker">STACK TECHNIQUE</p>
-        <h3>Mes compétences</h3>
-        <div id="skills-list" class="skills-list"></div>
-      </div>
-    </section>
-
-    <section class="projects-section section" id="projets">
-      <div class="section-heading">
+    <section class="section-shell intro-section" id="a-propos">
+      <div class="container intro-grid">
         <div>
-          <p class="section-kicker">02 / RÉALISATIONS</p>
-          <h2>Projets <span class="gradient-text">sélectionnés</span></h2>
+          <p class="eyebrow">01 / À PROPOS</p>
+          <h2>Transformer le risque en <span>décisions maîtrisées.</span></h2>
         </div>
-        <span class="heading-note">Une sélection de mon travail <span>↘</span></span>
-      </div>
-      <div class="project-grid" id="project-grid">
-        <p class="loading">Chargement des projets depuis data.json…</p>
+        <div class="intro-copy">
+          <p>Expert en Gouvernance, Risque & Conformité, j'interviens dans des environnements bancaires, assurantiels, énergétiques et SaaS.</p>
+          <p>Mon approche relie gouvernance de la sécurité, analyse de risques, conformité réglementaire et sécurité applicative. J'intègre également l'intelligence artificielle pour automatiser les analyses, améliorer le pilotage GRC et sécuriser les systèmes fondés sur les LLM et les pipelines ML.</p>
+          <div class="tag-list" aria-label="Référentiels et domaines maîtrisés">
+            <span>ISO 27001 / 27005</span><span>EBIOS RM / MEHARI</span><span>NIS2</span><span>DORA</span><span>RGPD</span><span>EU AI Act</span><span>ISO 42001</span><span>LLM Security</span>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="contact-panel section" id="contact">
-      <div>
-        <p class="section-kicker">03 / CONTACT</p>
-        <h2>Un projet en tête ?<br><span class="gradient-text">Parlons-en.</span></h2>
-        <p id="contact-text">Je suis toujours ouvert aux nouvelles idées et collaborations.</p>
+    <section class="section-shell expertise-section" id="expertise">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / DOMAINES D'INTERVENTION</p>
+            <h2>Une expertise au service de la <span>résilience.</span></h2>
+          </div>
+          <p class="section-note">Des interventions orientées décision, conformité et réduction concrète de l'exposition au risque.</p>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="expertise-card">
+            <div class="card-icon">01</div>
+            <h3>Gouvernance GRC</h3>
+            <p>SMSI, PSSI, tableaux de bord, KPIs, plans de remédiation et pilotage des audits de sécurité.</p>
+            <div class="mini-tags"><span>ISO 27001</span><span>Audit</span><span>KRI</span></div>
+          </article>
+          <article class="expertise-card">
+            <div class="card-icon">02</div>
+            <h3>Analyse de risques</h3>
+            <p>Identification, scoring et traitement des risques avec EBIOS RM, MEHARI, STRIDE et Threat Modeling.</p>
+            <div class="mini-tags"><span>EBIOS RM</span><span>MEHARI</span><span>STRIDE</span></div>
+          </article>
+          <article class="expertise-card featured-card">
+            <div class="card-icon">03</div>
+            <h3>AI Security & Governance</h3>
+            <p>EU AI Act, ISO 42001, LLM Security, Prompt Injection, Shadow AI et automatisation GRC par l'IA.</p>
+            <div class="mini-tags"><span>EU AI Act</span><span>ISO 42001</span><span>OWASP LLM</span></div>
+          </article>
+          <article class="expertise-card">
+            <div class="card-icon">04</div>
+            <h3>Conformité réglementaire</h3>
+            <p>NIS2, DORA, RGPD, PCI-DSS, LPM et Privacy by Design, adaptés aux enjeux métiers et opérationnels.</p>
+            <div class="mini-tags"><span>NIS2</span><span>DORA</span><span>RGPD</span></div>
+          </article>
+        </div>
       </div>
-      <a class="button button-primary" id="email-link" href="mailto:contact@example.com">Envoyer un message <span>↗</span></a>
+    </section>
+
+    <section class="section-shell skills-section">
+      <div class="container skills-grid">
+        <div>
+          <p class="eyebrow">03 / STACK D'EXPERTISE</p>
+          <h2>Des référentiels aux <span>outils opérationnels.</span></h2>
+          <p class="muted-copy">Une pratique construite sur des référentiels reconnus et leur application dans des environnements critiques.</p>
+        </div>
+        <div class="skill-groups">
+          <div class="skill-group"><strong>Référentiels</strong><p>ISO 27001 · ISO 27005 · EBIOS RM · MEHARI · NIST CSF · CIS Controls</p></div>
+          <div class="skill-group"><strong>Réglementation</strong><p>NIS2 · DORA · RGPD · PCI-DSS · LPM · Privacy by Design</p></div>
+          <div class="skill-group"><strong>AI Security</strong><p>EU AI Act · ISO 42001 · OWASP LLM · LLM Audit · Prompt Injection · Shadow AI</p></div>
+          <div class="skill-group"><strong>Outils</strong><p>Splunk · Nessus · Qualys · Burp Suite · Nmap · ServiceNow GRC · JIRA · Power BI</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell experience-section" id="experience">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">04 / EXPÉRIENCE</p>
+            <h2>Des environnements critiques, des <span>résultats concrets.</span></h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item current">
+            <div class="timeline-date">08/2023 → aujourd'hui</div>
+            <div class="timeline-content"><h3>Société Générale (BDDF)</h3><p class="role">Expert GRC & Sécurité Applicative · AI Integration Lead</p><p>Pilotage de la sécurité applicative de solutions SaaS, intégration de l'IA dans les analyses de risques, automatisation de la classification des risques et génération de rapports GRC.</p><div class="mini-tags"><span>GRC AI</span><span>Risk SaaS</span><span>Security by Design</span></div></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">10/2018 → 09/2022</div>
+            <div class="timeline-content"><h3>Allianz France</h3><p class="role">Ingénieur Sécurité GRC · Vulnerability & Risk Management</p><p>Management d'audits de sécurité, accompagnement des équipes infrastructure et applicatives, tableaux de bord Splunk et reporting des indicateurs de risque.</p><div class="mini-tags"><span>Risk Management</span><span>Vulnerability</span><span>SIEM / Splunk</span></div></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">10/2018 → 09/2019</div>
+            <div class="timeline-content"><h3>SAUR</h3><p class="role">Assistant RSSI · RGPD & Risk Management</p><p>Analyse de risques SaaS et Cloud, anonymisation des données personnelles, Privacy by Design et rédaction de Plans d'Assurance Sécurité.</p><div class="mini-tags"><span>EBIOS RM</span><span>RGPD</span><span>OIV / NIS</span></div></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">2012 → 2018</div>
+            <div class="timeline-content"><h3>BNP Paribas CIB · Crédit Agricole · La Banque Postale</h3><p class="role">Ingénieur Sécurité · Assistant RSSI · Auditeur · AMO</p><p>Contrôle des habilitations administrateurs, audits applicatifs, référentiels de sécurité, plans de remédiation et automatisation des contrôles.</p><div class="mini-tags"><span>IAM</span><span>Audit</span><span>Conformité SMSI</span></div></div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">01/2011 → 12/2011</div>
+            <div class="timeline-content"><h3>GDF SUEZ</h3><p class="role">Auditeur Sécurité · Pentest & Conformité Partenaires</p><p>Audits organisationnels, tests d'intrusion depuis Internet, rapports de failles et refonte des politiques de sécurité partenaires.</p><div class="mini-tags"><span>Pentest</span><span>ISO 2700x</span><span>ICS / OI</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell cases-section" id="etudes-de-cas">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">05 / ÉTUDES DE CAS</p>
+            <h2>Des sujets de sécurité liés aux <span>enjeux métiers.</span></h2>
+          </div>
+          <p class="section-note">Les descriptions sont volontairement génériques afin de préserver la confidentialité des organisations accompagnées.</p>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card"><div class="case-visual visual-ai"><span>AI</span></div><div class="case-body"><p class="case-kicker">AI SECURITY</p><h3>GRC augmentée par l'IA</h3><p>Automatisation de la classification des risques et de la génération de rapports GRC avec intégration d'un framework de gestion des risques IA.</p><div class="mini-tags"><span>LLM</span><span>EU AI Act</span><span>Risk Assessment</span></div><button class="text-button case-button" type="button" data-case="ai">Voir le contexte <span aria-hidden="true">↗</span></button></div></article>
+          <article class="case-card"><div class="case-visual visual-sec"><span>SEC</span></div><div class="case-body"><p class="case-kicker">SAAS SECURITY</p><h3>Security by Design SaaS</h3><p>Validation des exigences de sécurité dès la conception et pilotage des audits internes, externes et fournisseurs.</p><div class="mini-tags"><span>SaaS</span><span>Audit</span><span>ISO 27001</span></div><button class="text-button case-button" type="button" data-case="saas">Voir le contexte <span aria-hidden="true">↗</span></button></div></article>
+          <article class="case-card"><div class="case-visual visual-grc"><span>GRC</span></div><div class="case-body"><p class="case-kicker">PRIVACY</p><h3>Anonymisation et RGPD</h3><p>Pilotage de l'anonymisation des données personnelles, Privacy by Design et sécurisation des fournisseurs SaaS.</p><div class="mini-tags"><span>RGPD</span><span>Privacy by Design</span><span>Agile</span></div><button class="text-button case-button" type="button" data-case="rgpd">Voir le contexte <span aria-hidden="true">↗</span></button></div></article>
+          <article class="case-card"><div class="case-visual visual-soc"><span>SOC</span></div><div class="case-body"><p class="case-kicker">PILOTAGE DU RISQUE</p><h3>Dashboards et détection ML</h3><p>Tableaux de bord Splunk, suivi des indicateurs de risque et détection d'anomalies comportementales.</p><div class="mini-tags"><span>Splunk</span><span>SIEM</span><span>Machine Learning</span></div><button class="text-button case-button" type="button" data-case="soc">Voir le contexte <span aria-hidden="true">↗</span></button></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell credentials-section">
+      <div class="container credentials-grid">
+        <div><p class="eyebrow">06 / CERTIFICATIONS & FORMATION</p><h2>Des bases solides pour <span>inspirer confiance.</span></h2></div>
+        <div class="credential-list">
+          <div><strong>ISO 27001 Lead Auditor</strong><span>PECB Certified · actif</span></div>
+          <div><strong>McAfee Policy Auditor Admin</strong><span>Vulnerability Management</span></div>
+          <div><strong>EU AI Act Practitioner</strong><span>Parcours en cours</span></div>
+          <div><strong>ISO 42001 AI Management</strong><span>Formation 2025</span></div>
+          <div><strong>Master OPSI</strong><span>Université Lyon 2 · 2010</span></div>
+          <div><strong>Master Management des Risques</strong><span>Université de Poitiers · 2008</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-shell contact-section" id="contact">
+      <div class="container contact-panel">
+        <div><p class="eyebrow">07 / CONTACT</p><h2>Un enjeu de sécurité ou de conformité ?<br><span>Échangeons.</span></h2><p>Pour une mission GRC, une analyse de risques, un besoin de conformité ou un sujet AI Security, vous pouvez me contacter directement.</p></div>
+        <div class="contact-actions"><a class="button button-primary" href="/cdn-cgi/l/email-protection#047665626d6f6d2a65666061686865706d62447d656c6b6b2a62763b7771666e6167703954766d77612136346061213634676b6a7065677021363474766b626177776d6b6a6a61686861">Écrire un message <span aria-hidden="true">↗</span></a><a class="email-link" href="/cdn-cgi/l/email-protection#2f5d4e49464446014e4d4b4a43434e5b46496f564e47404001495d"><span class="__cf_email__" data-cfemail="c4b6a5a2adafadeaa5a6a0a1a8a8a5b0ada284bda5acababeaa2b6">[email&#160;protected]</span></a></div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <a class="brand footer-brand" href="#accueil"><span class="brand-icon">&lt;/&gt;</span> Mon <b>Portfolio</b></a>
-    <span>© <span id="year"></span> • Conçu avec passion et quelques lignes de code.</span>
-    <a class="back-top" href="#accueil">Retour en haut ↑</a>
-  </footer>
+  <footer class="site-footer"><div class="container footer-wrap"><span>© <span id="current-year"></span> Abdellatif Rafiki</span><span>GRC · Cybersécurité · AI Security</span><a href="#top">Retour en haut ↑</a></div></footer>
 
-  <script src="script.js"></script>
+  <dialog class="case-dialog" id="case-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner"><button class="dialog-close" type="button" aria-label="Fermer">×</button><p class="eyebrow">ÉTUDE DE CAS</p><h2 id="dialog-title"></h2><p id="dialog-text"></p><div id="dialog-tags" class="tag-list"></div><p class="dialog-note">Les détails opérationnels et les résultats chiffrés ne sont pas publiés afin de respecter la confidentialité des organisations accompagnées.</p></div>
+  </dialog>
+
+  <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="script_rafiki.js" defer></script>
 </body>
 </html>
