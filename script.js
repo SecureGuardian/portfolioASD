@@ -1,63 +1,67 @@
-async function loadPortfolio() {
-  const grid = document.getElementById("project-grid");
+(() => {
+  const menuButton = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('#main-nav');
+  const year = document.querySelector('#current-year');
+  const dialog = document.querySelector('#case-dialog');
+  const dialogTitle = document.querySelector('#dialog-title');
+  const dialogText = document.querySelector('#dialog-text');
+  const dialogTags = document.querySelector('#dialog-tags');
+  const closeButton = document.querySelector('.dialog-close');
 
-  try {
-    const response = await fetch("data.json");
-    if (!response.ok) throw new Error("Impossible de charger data.json");
-    const data = await response.json();
+  const cases = {
+    ai: {
+      title: 'GRC augmentée par l’IA',
+      text: 'Mise en place d’une approche combinant analyse de risques, classification assistée par LLM et génération de livrables GRC. L’objectif est d’améliorer la vitesse de traitement tout en conservant une validation humaine et une traçabilité des décisions.',
+      tags: ['AI GRC', 'LLM Security', 'EU AI Act', 'Risk Framework']
+    },
+    saas: {
+      title: 'Security by Design pour solutions SaaS',
+      text: 'Intégration des exigences de sécurité en amont des projets SaaS, revue des mesures proposées, pilotage des audits et validation des Plans d’Assurance Sécurité des prestataires.',
+      tags: ['SaaS', 'Security by Design', 'Audit', 'ISO 27001']
+    },
+    rgpd: {
+      title: 'Anonymisation des données et RGPD',
+      text: 'Pilotage d’un projet d’anonymisation des données personnelles, mise en œuvre du Privacy by Design et accompagnement des équipes dans un cadre Agile.',
+      tags: ['RGPD', 'Privacy by Design', 'Anonymisation', 'Agile']
+    },
+    soc: {
+      title: 'Dashboards sécurité et détection ML',
+      text: 'Construction de tableaux de bord de sécurité et suivi des indicateurs de risque, avec exploitation de la détection d’anomalies comportementales pour faciliter le pilotage des plans d’action.',
+      tags: ['Splunk', 'SIEM', 'KRI', 'Machine Learning']
+    }
+  };
 
-    document.title = `${data.profile.name} | Portfolio`;
-    document.getElementById("intro").textContent = data.profile.intro;
-    document.getElementById("about-description").textContent = data.profile.about;
-    document.getElementById("contact-text").textContent = data.profile.contactText;
-    document.getElementById("email-link").href = `mailto:${data.profile.email}`;
-    document.getElementById("project-count").textContent = String(data.projects.length).padStart(2, "0");
-    document.getElementById("skill-count").textContent = String(data.skills.length).padStart(2, "0");
+  if (year) year.textContent = new Date().getFullYear();
 
-    const tags = document.getElementById("skill-tags");
-    tags.innerHTML = data.skills.map(skill => `<span>${escapeHTML(skill.name)}</span>`).join("");
+  menuButton?.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+  });
 
-    const skillsList = document.getElementById("skills-list");
-    skillsList.innerHTML = data.skills.map(skill => `
-      <div class="skill-row">
-        <span>${escapeHTML(skill.name)}</span><span>${Number(skill.level)}%</span>
-        <div class="skill-bar"><i style="width:${Math.max(0, Math.min(100, Number(skill.level)))}%"></i></div>
-      </div>
-    `).join("");
+  nav?.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuButton?.setAttribute('aria-expanded', 'false');
+    });
+  });
 
-    grid.innerHTML = data.projects.map(project => `
-      <article class="project-card">
-        <div class="project-image">
-          <span class="image-code">${escapeHTML(project.symbol || "&lt;/&gt;")}</span>
-        </div>
-        <div class="project-content">
-          <h3>${escapeHTML(project.title)}</h3>
-          <p>${escapeHTML(project.description)}</p>
-          <div class="project-footer">
-            <div class="project-tech">
-              ${project.technologies.map(tech => `<span>${escapeHTML(tech)}</span>`).join("")}
-            </div>
-            <a class="project-link" href="${safeURL(project.link)}" target="_blank" rel="noopener noreferrer">Voir le projet ↗</a>
-          </div>
-        </div>
-      </article>
-    `).join("");
-  } catch (error) {
-    grid.innerHTML = `<p class="loading">Erreur de chargement : ${escapeHTML(error.message)}. Lance la page via un petit serveur local (voir README).</p>`;
-    console.error(error);
-  }
-}
+  document.querySelectorAll('.case-button').forEach((button) => {
+    button.addEventListener('click', () => {
+      const item = cases[button.dataset.case];
+      if (!item || !dialog) return;
+      dialogTitle.textContent = item.title;
+      dialogText.textContent = item.text;
+      dialogTags.replaceChildren(...item.tags.map((tag) => {
+        const element = document.createElement('span');
+        element.textContent = tag;
+        return element;
+      }));
+      dialog.showModal();
+    });
+  });
 
-function escapeHTML(value) {
-  return String(value).replace(/[&<>"']/g, char => ({
-    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
-  }[char]));
-}
-
-function safeURL(value) {
-  const url = String(value || "#");
-  return /^(https?:\/\/|mailto:|#)/i.test(url) ? escapeHTML(url) : "#";
-}
-
-document.getElementById("year").textContent = new Date().getFullYear();
-loadPortfolio();
+  closeButton?.addEventListener('click', () => dialog.close());
+  dialog?.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+})();
