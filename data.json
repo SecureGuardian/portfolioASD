@@ -1,46 +1,21 @@
 {
   "profile": {
     "name": "Abdellatif Rafiki",
-    "intro": "Développeur passionné par le web, l'automatisation et les technologies innovantes. Je conçois des expériences numériques modernes et utiles.",
-    "about": "J'aime transformer des idées en expériences web modernes, accessibles et efficaces. Je m'intéresse aussi à l'automatisation, à l'administration des systèmes et à la création d'outils qui simplifient le quotidien.",
-    "contactText": "Une idée, une collaboration ou un projet à construire ? Contacte-moi et donnons vie à ton prochain projet.",
-    "email": "contact@example.com"
+    "title": "Expert GRC & Cybersécurité · AI Security",
+    "email": "rafiki.abdellatif@yahoo.fr",
+    "experience": "13+ ans",
+    "certification": "ISO 27001 Lead Auditor",
+    "sectors": [
+      "Banque",
+      "Assurance",
+      "Énergie",
+      "SaaS"
+    ]
   },
-  "skills": [
-    { "name": "HTML & CSS", "level": 95 },
-    { "name": "JavaScript", "level": 82 },
-    { "name": "Python", "level": 78 },
-    { "name": "Ansible", "level": 75 },
-    { "name": "Jinja2", "level": 70 }
-  ],
-  "projects": [
-    {
-      "title": "Site vitrine futuriste",
-      "description": "Un site responsive au design néon, pensé pour présenter une marque ou une activité créative.",
-      "technologies": ["HTML", "CSS", "JavaScript"],
-      "symbol": "WEB",
-      "link": "https://github.com/"
-    },
-    {
-      "title": "Dashboard système",
-      "description": "Une interface de supervision synthétique pour visualiser des informations et indicateurs système.",
-      "technologies": ["HTML", "CSS", "UI"],
-      "symbol": "SYS",
-      "link": "https://github.com/"
-    },
-    {
-      "title": "Analyse de risque",
-      "description": "Intégration de la sécurité dans les projets.",
-      "technologies": ["HTML", "CSS", "UI"],
-      "symbol": "SYS",
-      "link": "https://github.com/"
-    },
-    {
-      "title": "Générateur Ansible",
-      "description": "Un projet d'automatisation qui utilise Python et Jinja2 pour générer des playbooks Ansible à partir de données.",
-      "technologies": ["Python", "Ansible", "Jinja2"],
-      "symbol": "AUT",
-      "link": "https://github.com/"
-    }
+  "principles": [
+    "Confidentialité des missions",
+    "Validation humaine des décisions sensibles",
+    "Security by Design",
+    "Conformité orientée métier"
   ]
 }
